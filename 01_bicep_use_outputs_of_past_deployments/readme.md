@@ -1,6 +1,6 @@
-# Use Outputs from Past Deployments with Bicep
+# Use outputs from past deployments with Bicep
 
-This folder contains code examples for my blog post **[Use Outputs from Past Deployments with Bicep](https://azureblog.urdl.me/posts/bicep-use-outputs-from-past-deployments/)**. The examples demonstrate how to reference and use outputs from previous Azure deployments in your Bicep templates.
+This folder contains code examples for my blog post **[Use outputs from past deployments with Bicep](https://azureblog.urdl.me/posts/bicep-use-outputs-from-past-deployments/)**. The examples demonstrate how to reference and use outputs from previous Azure deployments in your Bicep templates.
 
 ## Prerequisites
 
